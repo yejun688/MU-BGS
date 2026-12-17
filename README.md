@@ -144,7 +144,8 @@ python eval_mat.py \
 
 ## 📝 TODO List
 
-- [ ] Release support for the Stanford-ORB dataset.
+- [ ] **1. Refactor the codebase.** Reorganize the training, rendering, and evaluation code so each component is easier to use and maintain.
+- [ ] **2. Add support for more datasets.** Introduce a common dataset interface and add adapters for additional datasets, starting with Stanford-ORB.
 
 ## 🌷 Acknowledgments
 
